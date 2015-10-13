@@ -13,5 +13,5 @@ List of markers LASM actually understands
 List of markers soon to be implemented
 
 * $byte (value) - make a byte with a value
-* $interger (value) - make an interger with a value
+* $integer (value) - make an interger with a value
 * $raw - a multi-line marker which marks code meant to be directly assembled by the assembler
