@@ -18,7 +18,7 @@ LASM's syntax is really, really simple. In fact, this little example covers the 
 
 Markers are the lines that start with a $ and are only processed in memory; they do not directly produce instructions. There are single-line and multi-line markers. Single line markers are markers that can only use and affect a single of data. Multi-line markers have to end with a $end marker, and are used mainly for using code in place of other code.
 
-Address Labels are lines that start with a : and represent places in memory with text.
+Address Labels are lines that start with a : and represent places in memory, with text.
 
 Instructions are the words without any special symbol at the start. All instructions follow a format similar to this:
 	instruction value (- other value)
