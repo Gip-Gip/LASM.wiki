@@ -24,5 +24,3 @@ Instructions are the words without any special symbol at the start. All instruct
 	instruction value (- other value)
 Really the only instructions that don't follow this format are the logic instructions, which look like this:
 	logic @address < or = or > value or @address
-
-If you want a full list of markers and instructions, visit these links:
