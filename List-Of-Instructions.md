@@ -2,7 +2,7 @@
 
 List of instructions LASM actually understands
 
-* jump - "jump" to a location in memory
+* jump (address) (optional operator) (optional modifier) - "jump" to a location in memory
 
 ### In Development
 
