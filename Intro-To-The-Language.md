@@ -1,6 +1,6 @@
 As stated before, LASM is not really for people who don't even know what an Operating System is. While it has the basic syntax of most assembly languages, and the instructions are actual English, you can't go far without having to re-invent the wheel a few times. However, if  you're really angry at GCC, or you just have a lot of spare time, here is a quick rundown of the syntax (among other things).
 
-LASM's syntax is really, really simple. In fact, this little example covers the entire syntax:
+LASM's syntax is really, really simple. In fact, this little example covers (nearly) the entire syntax:
 
 	; Comment! yay
 	$flag stuff
