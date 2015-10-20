@@ -1,6 +1,6 @@
 # List Files
 
-Anything that starts with a period is interpreted as a list file. Currently only $flag supports this, but soon all markers and maybe some instructions will support this feature. This is a basic explanation of how file lists (will eventually) work:
+List files are exactly what they sound like; they list things. Anything that starts with a period can be interpreted as a list file. Currently only $flag supports this, but soon all markers and maybe some instructions will support this feature. This is a basic explanation of how list files (will eventually) work:
 
 	; Let's say this file (list.txt) is holding some configuration stuff...
 
