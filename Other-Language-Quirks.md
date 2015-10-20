@@ -1,1 +1,0 @@
-* Anything that starts with a period is interpreted as a list file. Currently only $flag supports this, but soon all markers and maybe some instructions will support this feature.
