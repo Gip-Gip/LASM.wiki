@@ -7,6 +7,7 @@ List of markers LASM actually understands
 * $if (flag)- a multi-lined marker that separates code by checking if a flag is set
 * $if not (flag)- a multi-lined marker that separates code by checking if a flag is not set
 * $flag (flag)- set a flag
+* $raw - a multi-line marker which marks code meant to be directly assembled by the assembler
 
 ## In Development
 
@@ -14,4 +15,3 @@ List of markers soon to be implemented
 
 * $byte (value) - make a byte with a value
 * $integer (value) - make an interger with a value
-* $raw - a multi-line marker which marks code meant to be directly assembled by the assembler
