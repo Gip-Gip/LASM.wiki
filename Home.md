@@ -19,5 +19,5 @@ The Literate ASseMbler is a product of both my newfound love of Ruby and anger t
 While you really can commit anything, I would greatly appreciate you doing the following:
 * Coming up with marker and instruction ideas
 * Error testing LASM to the fullest extent (making sure all errors make sense and are related)
-* Making sure I (and really anyone else) follow a C-style syntax when writing code (adding semicolons to the ends of lines, putting parentheses when providing arguments to functions, ect.)
+* Making sure I (and really anyone else) follow the [Ruby Styleguide](https://github.com/styleguide/ruby)
 * Not wasting valuable time on LASM (it's my job, not yours. Unless you have plenty of spare time, you should not even know of LASM)
