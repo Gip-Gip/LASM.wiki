@@ -6,13 +6,14 @@ The Literate ASseMbler is a product of both my newfound love of Ruby and anger t
 # In Development Features
 
 * Math instructions
-* More effecent code generation
+* More efficient code generation
+* Source file comments and documentation
+* Standard Ruby formatting
 
 # Maybe Upcoming Features
 
 * A working language
 * A better wiki
-* Source file comments and documentation
 
 # Things You Can Do
 
