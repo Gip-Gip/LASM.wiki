@@ -16,7 +16,7 @@ LASM's syntax is really, really simple. In fact, this little example covers (nea
 
 	$end
 
-Markers are the lines that start with a $ and are only processed in memory; they do not directly produce instructions. There are single-line and multi-line markers. Single line markers are markers that can only use and affect a single line of data. Multi-line markers have to end with a $end marker, and are used mostly for seperating code based on other stuff.
+Markers are the lines that start with a $ and are only processed in memory; they do not directly produce instructions. There are single-line and multi-line markers. Single line markers can only use and affect a single line of data. Multi-line markers have to end with a $end marker, and are used mostly for seperating code based on other stuff.
 
 Address Labels are lines that start with a : and represent places in memory, with text.
 
