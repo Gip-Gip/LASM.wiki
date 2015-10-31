@@ -21,6 +21,9 @@ Markers are the lines that start with a $ and are only processed in memory; they
 Address Labels are lines that start with a : and represent places in memory, with text.
 
 Instructions are the words without any special symbol at the start. All instructions follow a format similar to this:
+
 	instruction value (- other value)
+
 Really the only instructions that don't follow this format are the logic instructions, which look like this:
+
 	logic @address < or = or > value or @address
